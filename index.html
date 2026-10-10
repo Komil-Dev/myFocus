@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <title>Minimal Clock</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="app">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="status-dot"></span>
+        <span>MINIMAL CLOCK</span>
+      </div>
+
+      <div class="top-right">
+        <span id="timezone">LOCAL TIME</span>
+
+        <button id="themeBtn" class="icon-button" aria-label="Toggle light and dark mode" title="Toggle theme">
+          ☀
+        </button>
+
+        <button id="fullscreenBtn" class="icon-button" aria-label="Toggle fullscreen" title="Fullscreen">
+          ⛶
+        </button>
+      </div>
+    </header>
+
+    <section class="clock-area">
+      <div class="clock" aria-label="Current time">
+        <div class="time-unit">
+          <div class="digit-panel">
+            <span id="hours">00</span>
+          </div>
+          <span class="unit-label">HOURS</span>
+        </div>
+
+        <span class="separator">:</span>
+
+        <div class="time-unit">
+          <div class="digit-panel">
+            <span id="minutes">00</span>
+          </div>
+          <span class="unit-label">MINUTES</span>
+        </div>
+
+        <span class="separator">:</span>
+
+        <div class="time-unit seconds-unit">
+          <div class="digit-panel">
+            <span id="seconds">00</span>
+          </div>
+          <span class="unit-label">SECONDS</span>
+        </div>
+
+        <div class="ampm" id="ampm">AM</div>
+      </div>
+
+      <div class="date" id="date">Monday, January 1, 2026</div>
+    </section>
+
+    <footer class="bottom-bar">
+      <span>TIME IS NOW</span>
+      <button id="hideBtn" class="text-button">Hide controls ↗</button>
+    </footer>
+
+    <div class="hidden-hint">
+      Press <kbd>ESC</kbd> to show controls
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
